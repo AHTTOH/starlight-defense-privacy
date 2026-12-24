@@ -25,7 +25,7 @@
   <p class="muted">시행일: 2026년 12월 24일. 운영: 안똔AI</p>
 
   <h2>1. 개요</h2>
-  <p>별빛 수비대(이하 "게임")는 회원 가입이 없고 이름, 전화번호, 주소를 받지 않습니다. 게임을 처음 켜면 게임 서버가 기기마다 익명 사용자 ID를 하나 만들고, 저장 백업, 별보석 지갑, 구매 확인, 우편, 주간 순위, 월정액 구독을 이 ID로 처리합니다. 게임 서버는 Supabase Inc.의 클라우드이며 데이터는 서울 리전에 저장합니다. 보상형 광고는 Google AdMob으로 제공합니다.</p>
+  <p>별빛 수비대(이하 "게임")는 회원 가입이 없고 이름, 전화번호, 주소를 받지 않습니다. 게임을 처음 켜면 게임 서버가 기기마다 익명 사용자 ID를 하나 만들고, 저장 백업, 별보석 지갑, 구매 확인, 우편, 주간 순위, 월정액 구독을 이 ID로 처리합니다. 게임 서버는 Supabase Inc.의 클라우드이며 데이터는 서울 리전에 저장합니다. 장애에 대비한 암호화 백업은 Oracle 클라우드의 싱가포르 리전에 둡니다. 보상형 광고는 Google AdMob으로 제공합니다.</p>
 
   <h2>2. 처리하는 정보, 목적, 보유 기간</h2>
   <div class="wide"><table>
@@ -42,10 +42,11 @@
     <tr><td data-l="항목">문의</td><td data-l="정보">보내신 메일 주소와 내용</td><td data-l="목적">문의 답변, 환불과 삭제 요청 처리</td><td data-l="보유 기간">처리한 날부터 3년(소비자의 불만과 분쟁 처리 기록)</td></tr>
     <tr><td data-l="항목">광고</td><td data-l="정보">광고 식별자, 앱 세트 ID, IP 주소(대략적인 위치 추정에 쓰입니다), 기기와 앱 정보, 광고 노출과 클릭 같은 이용 행동, 충돌과 성능 진단 정보</td><td data-l="목적">광고 표시, 광고 성과 측정, 부정 클릭 방지</td><td data-l="보유 기간">Google의 방침에 따름</td></tr>
   </table></div>
-  <p>앱을 켤 때 스토어 종류와 앱 버전을 서버에 보내 업데이트와 점검 안내를 받습니다.이 요청의 내용은 데이터베이스에 저장하지 않습니다.</p>
+  <p>앱을 켤 때 스토어 종류와 앱 버전을 서버에 보내 업데이트와 점검 안내를 받습니다. 이 요청의 내용은 데이터베이스에 저장하지 않습니다.</p>
 
   <h2>3. 보유 기간과 파기</h2>
   <p>계정을 삭제하면 위 표의 정보를 서버 데이터베이스에서 바로 지웁니다. 결제 기록만 전자상거래 등에서의 소비자보호에 관한 법률 제6조와 같은 법 시행령 제6조에 따라 결제일부터 5년 동안 보관한 뒤 지웁니다. 이때 익명 사용자 ID, 결제 토큰, 스토어의 검증 내용은 먼저 지우므로 남는 기록은 누구의 것인지 알 수 없습니다. 남는 기록은 주문 번호, 상품, 결제 금액, 스토어, 시각, 결과와 그 결제의 별보석 지급과 환불 기록, 구독 번호와 상태와 끝나는 시각입니다.</p>
+  <p>서버 데이터베이스는 매일 한 번 암호화해 백업하고, 백업 파일은 만든 날부터 32일 안에 지웁니다. 삭제한 정보도 그때까지 백업 파일에 남으며, 백업은 장애가 났을 때 데이터베이스를 되살리는 데만 씁니다.</p>
   <p>서버에 저장한 진행, 결제, 구독, 복구 코드가 하나도 없는 익명 계정은 마지막 접속에서 30일이 지나면 자동으로 지웁니다.</p>
 
   <h2>4. 처리 위탁과 국외 이전</h2>
@@ -53,6 +54,7 @@
   <div class="wide"><table>
     <tr><th>받는 회사</th><th>맡기는 일</th><th>정보</th><th>나라와 방법</th></tr>
     <tr><td data-l="받는 회사">Supabase Inc.<br><a href="mailto:privacy@supabase.com">privacy@supabase.com</a></td><td data-l="맡기는 일">게임 서버와 데이터베이스 운영</td><td data-l="정보">2항의 광고와 문의를 뺀 정보</td><td data-l="나라와 방법">대한민국(서울 리전)에 저장. 요청은 암호화된 통신으로 보내며, 이용자와 가까운 다른 나라의 서버를 거쳐 처리될 수 있습니다. 보유 기간은 2항, 3항과 같습니다.</td></tr>
+    <tr><td data-l="받는 회사">Oracle Corporation(Oracle Cloud)<br><a href="https://www.oracle.com/legal/privacy/">개인정보처리방침</a></td><td data-l="맡기는 일">데이터베이스 백업 파일 보관</td><td data-l="정보">2항의 광고와 문의를 뺀 정보(서버 로그 제외)</td><td data-l="나라와 방법">싱가포르. 매일 한 번 암호화된 통신으로 보내고 암호화한 파일로 보관합니다. 만든 날부터 32일 안에 지웁니다.</td></tr>
     <tr><td data-l="받는 회사">Google LLC<br><a href="https://policies.google.com/privacy">개인정보처리방침</a></td><td data-l="맡기는 일">광고 제공(AdMob), 문의 메일 수신(Gmail)</td><td data-l="정보">2항의 광고 정보, 문의 정보</td><td data-l="나라와 방법">미국 등 Google의 서버가 있는 나라. 앱을 쓰는 동안과 메일을 보낼 때 네트워크로 전송됩니다.</td></tr>
     <tr><td data-l="받는 회사">앱을 받은 스토어(Google LLC, 원스토어 주식회사, Apple Inc.)</td><td data-l="맡기는 일">결제와 구독</td><td data-l="정보">주문 번호, 상품, 결제 토큰, 계정 표식</td><td data-l="나라와 방법">각 스토어의 방침에 따름</td></tr>
   </table></div>
@@ -64,7 +66,7 @@
   <h2 id="delete">6. 이용자의 권리와 계정 삭제</h2>
   <p>이용자는 자신의 정보를 열람, 정정, 삭제하거나 처리를 멈추도록 요구할 수 있습니다.</p>
   <ul>
-    <li>게임 안에서 삭제: 설정의 계정 칸에서 계정 삭제를 누르고 확인합니다. 서버의 정보가 바로 지워지고(결제 기록은 3항에 따릅니다) 기기의 진행도 처음 상태로 돌아갑니다.</li>
+    <li>게임 안에서 삭제: 설정의 계정 칸에서 계정 삭제를 누르고 확인합니다. 서버의 정보가 바로 지워지고(결제 기록과 백업 파일은 3항에 따릅니다) 기기의 진행도 처음 상태로 돌아갑니다.</li>
     <li>게임을 지웠거나 열 수 없을 때: 설정 화면에 있던 계정 ID나 스토어 주문 번호를 적어 <a href="mailto:ai.antton.ai@gmail.com">ai.antton.ai@gmail.com</a>으로 요청해 주십시오. 7일 안에 처리하고 회신합니다. 계정 ID를 모르시면 마지막 접속 날짜와 진행 단계를 적어 주십시오.</li>
     <li>열람, 정정, 처리 정지: 같은 메일로 요청해 주십시오. 법정대리인이나 위임받은 사람도 요청할 수 있습니다.</li>
   </ul>
@@ -89,7 +91,7 @@
   <p class="muted">Effective: December 24, 2026. Operator: Antton AI</p>
 
   <h2>1. Overview</h2>
-  <p>Starlight Defense (the "game") has no sign-up and does not ask for your name, phone number or address. On first launch the game server creates one anonymous user ID per device, and your save backup, star gem wallet, purchase verification, mail, weekly rankings and monthly subscription are handled with that ID. The game server runs on Supabase Inc.'s cloud and the data is stored in the Seoul region. Rewarded ads are served through Google AdMob.</p>
+  <p>Starlight Defense (the "game") has no sign-up and does not ask for your name, phone number or address. On first launch the game server creates one anonymous user ID per device, and your save backup, star gem wallet, purchase verification, mail, weekly rankings and monthly subscription are handled with that ID. The game server runs on Supabase Inc.'s cloud and the data is stored in the Seoul region. Encrypted backups for recovery from failures are kept in the Singapore region of Oracle Cloud. Rewarded ads are served through Google AdMob.</p>
 
   <h2>2. What we process, why, and for how long</h2>
   <div class="wide"><table>
@@ -110,6 +112,7 @@
 
   <h2>3. Retention and deletion</h2>
   <p>When you delete your account, the information above is deleted from the server database right away. Only payment records are kept for five years from the payment, as required by Article 6 of the Act on Consumer Protection in Electronic Commerce of Korea and Article 6 of its Enforcement Decree, and then deleted. The anonymous user ID, the payment token and the store's verification details are removed first, so the remaining records cannot be linked to you. They are the order ID, product, amount, store, time and result, the gem grant and refund entries of that payment, and the subscription ID, status and end time.</p>
+  <p>The server database is backed up once a day in encrypted form, and each backup file is deleted within 32 days of being made. Information you delete stays in backup files until then. Backups are used only to restore the database after a failure.</p>
   <p>An anonymous account with no server save, payment, subscription or recovery code is deleted automatically 30 days after its last visit.</p>
 
   <h2>4. Processors and overseas transfer</h2>
@@ -117,6 +120,7 @@
   <div class="wide"><table>
     <tr><th>Company</th><th>Work</th><th>Information</th><th>Country and method</th></tr>
     <tr><td data-l="Company">Supabase Inc.<br><a href="mailto:privacy@supabase.com">privacy@supabase.com</a></td><td data-l="Work">Running the game server and database</td><td data-l="Information">Everything in section 2 except ads and support</td><td data-l="Country and method">Stored in Korea (Seoul region). Requests are sent encrypted and may be processed on a server in another country close to you. Retention follows sections 2 and 3.</td></tr>
+    <tr><td data-l="Company">Oracle Corporation (Oracle Cloud)<br><a href="https://www.oracle.com/legal/privacy/">Privacy policy</a></td><td data-l="Work">Keeping database backup files</td><td data-l="Information">Everything in section 2 except ads, support and server logs</td><td data-l="Country and method">Singapore. Sent once a day over an encrypted connection and kept as encrypted files. Deleted within 32 days of being made.</td></tr>
     <tr><td data-l="Company">Google LLC<br><a href="https://policies.google.com/privacy">Privacy policy</a></td><td data-l="Work">Ads (AdMob), receiving support email (Gmail)</td><td data-l="Information">Ad information and support messages in section 2</td><td data-l="Country and method">The United States and other countries where Google has servers. Sent over the network while you use the app and when you email us.</td></tr>
     <tr><td data-l="Company">The store you downloaded the game from (Google LLC, ONE store Co., Ltd. or Apple Inc.)</td><td data-l="Work">Payments and subscriptions</td><td data-l="Information">Order ID, product, payment token, account marker</td><td data-l="Country and method">Under each store's policy</td></tr>
   </table></div>
@@ -128,7 +132,7 @@
   <h2 id="delete-en">6. Your rights and account deletion</h2>
   <p>You may ask to access, correct or delete your information, or to stop its processing.</p>
   <ul>
-    <li>In the game: open Settings, choose Delete Account in the Account section and confirm. The information on the server is deleted right away (payment records follow section 3) and the progress on the device is reset.</li>
+    <li>In the game: open Settings, choose Delete Account in the Account section and confirm. The information on the server is deleted right away (payment records and backup files follow section 3) and the progress on the device is reset.</li>
     <li>If you removed the game or cannot open it: email <a href="mailto:ai.antton.ai@gmail.com">ai.antton.ai@gmail.com</a> with the Account ID from the Settings screen or a store order number. We handle requests within 7 days and reply. If you do not know the Account ID, tell us the date of your last visit and your stage.</li>
     <li>Access, correction or stopping processing: use the same email. A legal guardian or an authorized person may also ask.</li>
   </ul>
