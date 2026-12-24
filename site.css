@@ -1,4 +1,4 @@
-/* 별빛 수비대 공개 페이지 공통 모양(첫 화면, 방침, 약관, 지원, 확률). 글꼴은 산세리프만 쓴다. */
+/* 별빛 소녀 수비대 공개 페이지 공통 모양(첫 화면, 방침, 약관, 지원, 확률). 글꼴은 산세리프만 쓴다. */
 :root { --ink: #10182f; --muted: #525c73; --line: #d5dbe8; --bg: #ffffff; --head: #eef3fd; --link: #1746c4; --night: #0b1233; --gold: #ffd23f; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.75 Pretendard, -apple-system, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
